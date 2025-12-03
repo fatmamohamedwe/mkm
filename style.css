@@ -1,0 +1,19 @@
+*{margin: 0;padding: 0;}
+.contanier{text-align: center;padding: 25px;background-image: url(offer-background.jpg);}
+h1{color: peru;letter-spacing: 1px;font-family: cursive;margin: auto;
+overflow: hidden;width: 80%;font-size: xx-large;}
+h1:hover{color: white;}
+h2{color: white;letter-spacing: 1px;font-family: 'Courier New', Courier, monospace;
+padding: 5px;}
+p{padding: 10px;color: white;font-family: Arial, Helvetica, sans-serif;}
+.offers-items-wrapper p:hover{color: peru;}
+s{color: white;}
+span{color: white;}
+.offers-items-wrapper{display: flex;padding: 15px;gap: 30px;text-shadow: 10px 15px 5px;
+overflow: hidden;transition: transform 0.5s ease-in-out;}
+.slide{text-align: center,}
+.prev{position: absolute;top: 35%;left: 3px;}
+.next{position: absolute;top: 35%;right: 3px;}
+button{background-color: black;color: white;border-radius: 4px;border: none;}
+.img-gallery{text-align: center;background-image: url(offer-background.jpg);}
+.img-gallery img{border-radius: 5px;border: none;gap: 10px;}
